@@ -1,0 +1,23 @@
+# Allow major Search & AI Assistant Search Crawlers (for citations & live answers)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Optional: Separate AI model training preference from Search visibility.
+# Uncomment the two lines below ONLY if you prefer to opt out of OpenAI training crawls
+# while staying visible in ChatGPT Search (OAI-SearchBot):
+# User-agent: GPTBot
+# Disallow: /
+
+Sitemap: https://yourwebsite.com/sitemap_index.xml

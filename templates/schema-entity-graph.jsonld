@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yourwebsite.com/#organization",
+      "name": "Your Brand Name",
+      "url": "https://yourwebsite.com/",
+      "description": "Clear, factual 1-2 sentence summary of what your brand creates and who it helps."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yourwebsite.com/#website",
+      "name": "Your Brand Name",
+      "url": "https://yourwebsite.com/",
+      "publisher": {
+        "@id": "https://yourwebsite.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Your Brand Name offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Give a direct, factual 2-sentence answer matching the exact visible FAQ text on your page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Your Brand Name protect user privacy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "State your real, verified privacy and data handling practices clearly without marketing hype."
+          }
+        }
+      ]
+    }
+  ]
+}
