@@ -60,6 +60,19 @@ Re-scanning immediately confirmed **`100/100`** (`10/10` technical pillars passi
 
 ---
 
+## Live Dec 28, 2026 Benchmark: 24 Major Tech & SaaS Websites Audited
+
+We scanned 24 live `HTTP 200` tech, SaaS, and developer homepages on December 28, 2026. Key findings:
+- **`66.7%` (`16/24`)** already serve a live `/llms.txt` directory (`stripe.com`, `shopify.com`, `linear.app`, `notion.so`, `vercel.com`, `supabase.com`, `cloudflare.com`, `webflow.com`, `wordpress.org`, `woocommerce.com`, `hubspot.com`, `mailchimp.com`, `zapier.com`, `loom.com`, `calendly.com`, `setapp.com`) — while **`33.3%` (`8/24`)** still do not (`apple.com`, `figma.com`, `canva.com`, `framer.com`, `airtable.com`, `cursor.com`, `obsidian.md`, `anthropic.com`).
+- **`33.3%` (`8/24`)** ship **zero `application/ld+json` structured data** on their homepage (`stripe.com`, `shopify.com`, `linear.app`, `figma.com`, `setapp.com`, `framer.com`, `airtable.com`, `obsidian.md`).
+- **`95.8%` (`23/24`)** are missing `FAQPage` JSON-LD on their homepage (only `zapier.com` shipped it).
+- **`100%` (`24/24`)** keep `OAI-SearchBot` and `PerplexityBot` allowed in `robots.txt`, while `3/24` (`figma.com`, `canva.com`, `loom.com`) block `GPTBot` training separately.
+
+**Compare your own website head-to-head against any competitor live (free, 8 seconds, zero signup):**
+👉 **[https://ingoampt.com/ai-geo-audit/?scan=setapp.com&vs=apple.com](https://ingoampt.com/ai-geo-audit/?scan=setapp.com&vs=apple.com)**
+
+---
+
 ## Included Templates
 - [`scripts/geo_quick_check.py`](scripts/geo_quick_check.py) — Zero-dependency Python 3 CLI GEO checker
 - [`templates/robots-ai-search.txt`](templates/robots-ai-search.txt) — Clean search-bot-friendly `robots.txt`
